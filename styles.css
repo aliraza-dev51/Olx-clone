@@ -253,31 +253,88 @@ input[type="text"] {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+  .sell-btn{
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+
+  }
   .navbar {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    justify-content: start;
+    height: 150px;
+    position: relative;
   }
+  .logo-section .logo svg{
+    width: 100px;
+    height: 100px;
+   align-items: center;
+       background-color: #ffffff;
+
+
+    border-radius: 10px;
+    margin: 0% 0;
+   
+  }
+  .nav-links a{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+    padding: 10px 0%;
+    justify-content: center;
+    align-items: center;
+  
+  }
+  .cstm{
+  
+    width: 800px;
+    fill: #3a77ff;
+    padding: 4px 4px 4px 4px;
+    
+}
+
 
   .search-box {
-    flex-direction: column;
-    width: 95%;
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+   
+  }
+  .search-box input{
+    width: 100%;
+    padding: 12px 2%;
   }
 
-  .location {
+  .location-box {
     border-right: none;
-    border-bottom: 1px solid #ccc;
+    display: block;
+  
     width: 100%;
   }
 .icon{
-  visibility: hidden;
+ width: 10px;
+
 }
   input[type="text"] {
     width: 100%;
   }
-
+    .search > input{
+      padding: 10px 15%;
+    }
   .search-btn {
     width: 100%;
     justify-content: center;
+    padding: 12px;
+  }
+  .arrow{
+    display: inline-flex;
+  }
+  .search-section{
+    display: block;
+    
   }
 }
 .navbar-navlinks {
@@ -360,10 +417,14 @@ input[type="text"] {
   color: #111;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .hero h1 { font-size: 28px; }
-  .menu { gap: 10px; font-size: 14px; justify-content: center; }
+  .menu { gap: 10px; font-size: 14px; flex-direction: column; align-items: center;}
   .categories { padding: 30px 5%; gap: 12px; }
+  .banner img{
+    width: 90%;
+    object-fit: cover;
+  }
 }
 .section-header {
   display: flex;
